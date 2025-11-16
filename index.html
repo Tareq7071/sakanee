@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta name="description"
+    content="سكني يوفر أفضل خيارات السكن الجامعي في الأردن. غرف مؤثثة، موقع مثالي، صيانة دورية، وخدمات تنظيف. احجز سكنك اليوم!">
+  <meta name="keywords" content="سكن جامعي، سكن طلاب، شقق طلابية، سكن الاردن، غرف مفروشة، سكن آمن">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title translate="no">سكني - السكن الجامعي الأمثل</title>
+  <link rel="icon" href="img/logo1.png" type="image/png">
+  <link rel="stylesheet" href="sakane.css">
+
+<body>
+  <header>
+    <img src="img/logo1.png" alt="شعار سكني">
+    <h1 id="site-title" translate="no">سكني</h1>
+    <p id="site-slogan">وجهتك الأولى للسكن الجامعي الآمن والمريح</p> <button id="language-toggle-btn"
+      class="language-button" aria-label="Toggle language">English</button>
+  </header>
+
+  <nav>
+    <a href="#features" data-lang-key="navFeatures">مزايا السكن</a>
+    <a href="#" id="openUniversityModalBtn" data-lang-key="navChooseUni">اختر جامعتك</a>
+    <a href="#types" data-lang-key="navTypes">أنواع السكن</a>
+    <a href="#contact" data-lang-key="navContact">تواصل معنا</a>
+  </nav>
+  <section id="features">
+    <h2 data-lang-key="featuresSectionTitle">مزايا السكن</h2>
+    <div class="features">
+      <div class="box">
+        <img src="img/ma.jpg" alt="غرف">
+        <h3 data-lang-key="feature1Title">غرف مؤثثة</h3>
+        <p data-lang-key="feature1Desc">كل الغرف تحتوي على أثاث حديث، تكييف.</p>
+      </div>
+     
+      <div class="box">
+        <img src="img/ss.jpg" alt="صيانة">
+        <h3 data-lang-key="feature3Title">صيانة دورية</h3>
+        <p data-lang-key="feature3Desc">خدمات صيانة سريعة ومجدولة لضمان بيئة مثالية.</p>
+      </div>
+      <div class="box">
+        <img src="img/cc.jpg" alt="تنظيف">
+        <h3 data-lang-key="feature4Title">خدمة التنظيف</h3>
+        <p data-lang-key="feature4Desc">خدمة التنظيف تقدم باحترافية عالية من قبل فرق مدربة لضمان بيئه نظيفة و صحية و
+          مريحة للسكن</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="types">
+    <h2 id="housingTypesTitle" data-lang-key="typesSectionTitle">أنواع السكن</h2>
+    <div class="types">
+      <div class="box" id="singleHousing" tabindex="0" role="button" data-lang-key="singleHousingBox">
+        <img src="img/single.jpg" alt="فردي">
+        <h3 data-lang-key="singleHousingTitle">سكن فردي</h3>
+        <p data-lang-key="singleHousingDesc">للطالب الذي يبحث عن الخصوصية التامة والهدوء.</p>
+      </div>
+      <div class="box" id="sharedHousing" tabindex="0" role="button" data-lang-key="sharedHousingBox">
+        <img src="img/grube.jpg" alt="مشترك">
+        <h3 data-lang-key="sharedHousingTitle">سكن مشترك</h3>
+        <p data-lang-key="sharedHousingDesc">غرف بتكلفة أقل ومناسبة للتواصل الاجتماعي.</p>
+      </div>
+    </div>
+
+    <div class="group-options" id="groupOptions">
+    </div>
+
+    <div class="housing-options" id="housingOptions">
+      <h3 id="housingListTitle">السكنات المتاحة:</h3>
+      <ul id="housingList">
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 data-lang-key="contactSectionTitle">تواصل معنا</h2>
+    <p data-lang-key="contactEmail">📧 البريد الإلكتروني: info@sakani.com</p>
+    <p data-lang-key="contactPhone">📞 الهاتف: 966500000000+</p>
+    <p data-lang-key="contactAddress">📍 العنوان: الاردن , عمان</p>
+  </section>
+
+  <footer>
+    <span data-lang-key="footerText">&copy; 2025 سكني - جميع الحقوق محفوظة</span>
+  </footer>
+
+  <div id="universitySelectionModal" class="modal">
+    <div class="modal-content">
+      <span class="close-button" id="closeUniversityModalBtn">&times;</span>
+      <h2 data-lang-key="modalUniTitle">اختر جامعتك</h2>
+      <ul class="universities-list" id="universitiesList">
+      </ul>
+    </div>
+  </div>
+
+  <div id="housingDetailsModal" class="modal">
+    <div class="modal-content">
+      <span class="close-button" id="closeHousingDetailsModalBtn">&times;</span>
+      <h3 id="housingDetailsTitle"></h3>
+      <div class="housing-details-body">
+        <div class="housing-details-images" id="housingDetailsImages">
+        </div>
+        <div class="housing-details-info">
+          <p><strong data-lang-key="detailsLocation">المكان:</strong> <span id="housingDetailsLocation"></span></p>
+          <p><strong data-lang-key="detailsPeople">عدد الأشخاص:</strong> <span id="housingDetailsPeople"></span></p>
+          <p><strong data-lang-key="detailsPrice">السعر:</strong> <span id="housingDetailsPrice"></span></p>
+          <p><strong data-lang-key="detailsFacilities">المرافق:</strong> <span id="housingDetailsFacilities"></span></p>
+          <p id="housingDetailsDescription"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="https://wa.me/962791513210?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%2C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%B3%D9%83%D9%86%20%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%8A."
+    target="_blank" class="whatsapp-fab">
+    <img src="img/wats.svg.webp" alt="تواصل واتساب" class="whatsapp-fab-icon">
+  </a>
+
+  <script src="sakane.js"></script>
+</body>
+
+</html>
